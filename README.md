@@ -22,13 +22,18 @@ Backend: FastAPI, REST APIs, PostgreSQL, MongoDB
 
 Tools: Docker, Git, GitHub, Pytest
 
-Featured Projects
+Featured Projects : 
+
 AI Financial Advisor — Agentic RAG pipeline for financial analysis.
 MediAI — Medical document intelligence and question-answering platform.
 Custom Transformer — Transformer architecture implemented from scratch using PyTorch.
+
 Let's Connect
+
 Portfolio: https://sam-17-f42l.vercel.app/
+
 GitHub: https://github.com/msamir-17
+
 LinkedIn: https://www.linkedin.com/in/mohammadsamir-khan/
 
 📩 Email: samirkhan003786@gmail.com
