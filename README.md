@@ -42,7 +42,7 @@ I design and build intelligent applications powered by **Large Language Models**
 
 ## 🚀 Featured Projects
 
-### 🏦 AI Financial Advisor
+### 🏦 [AI Financial Advisor](https://github.com/msamir-17/AI-Finance-Advisor)
 An **agentic RAG pipeline** for financial analysis, combining retrieval over financial documents with multi-step agent reasoning.
 `LangGraph` · `RAG` · `Agents` · `Python`
 
